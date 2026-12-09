@@ -1,0 +1,7 @@
+{
+  "name": "Emergency Biometric Health ID System",
+  "description": "A biometric patient identification system that uses facial recognition to quickly retrieve critical medical information in emergency situations.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
